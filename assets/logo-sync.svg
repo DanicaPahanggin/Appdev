@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="LunaSync sync logo">
+  <defs>
+    <linearGradient id="g1" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#2f5f5b" />
+      <stop offset="100%" stop-color="#3e7c73" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="transparent" />
+  <g transform="translate(10,10)">
+    <circle cx="50" cy="50" r="44" fill="#f7fffd" stroke="rgba(62,124,115,0.08)" stroke-width="4" />
+    <g transform="translate(10,12)" fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 38a30 30 0 0 1 36-18" />
+      <path d="M60 62a30 30 0 0 1-36 18" />
+      <path d="M54 20 L66 18 L64 30" stroke="url(#g1)" fill="url(#g1)" />
+      <path d="M46 80 L34 82 L36 70" stroke="url(#g1)" fill="url(#g1)" />
+    </g>
+    <circle cx="50" cy="50" r="8" fill="#3e7c73" />
+  </g>
+</svg>

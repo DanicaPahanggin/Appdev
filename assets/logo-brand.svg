@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-label="LunaSync logo">
+  <defs>
+    <linearGradient id="tg" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#2f5f5b"/>
+      <stop offset="100%" stop-color="#3e7c73"/>
+    </linearGradient>
+  </defs>
+  <!-- transparent background -->
+  <rect width="300" height="72" fill="transparent"/>
+
+  <!-- simple house mark -->
+  <g transform="translate(12,8) scale(0.9)">
+    <path d="M36 4 L60 28 L60 52 H12 V28 Z" fill="url(#tg)"/>
+    <rect x="22" y="30" width="10" height="12" rx="1" fill="#fff" opacity="0.12"/>
+    <path d="M8 28 L36 4 L64 28" fill="none" stroke="#20453f" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M36 12 L36 52" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+  </g>
+
+  <!-- wordmark -->
+  <g transform="translate(100,44)">
+    <text x="0" y="0" font-family="Manrope, Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="28" font-weight="800" fill="#20453f">Luna</text>
+    <text x="78" y="0" font-family="Manrope, Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#3e7c73">SYNC</text>
+  </g>
+</svg>
